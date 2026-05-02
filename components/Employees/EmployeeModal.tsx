@@ -28,8 +28,8 @@ export default function EmployeeModal({ employee, onClose, onSave }: EmployeeMod
 
   useEffect(() => {
     if (employee) {
-      const { id, ...rest } = employee;
-      void id;
+      const { id: _, ...rest } = employee;
+      void _;
       setForm(rest);
     } else {
       setForm(emptyEmployee);
